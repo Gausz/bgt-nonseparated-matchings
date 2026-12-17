@@ -47,7 +47,7 @@ in all 10 cases tested.
   `VERIFIED` or `FAILED`. Compile the C version with `gcc -O2 -o rup_check rup_check.c`.
 - `certificates/` — the CNF formulas of the certified cases, the full (3,3) proof, and
   `SHA256SUMS.txt` for all formulas and proofs. The larger proofs (104 MB to 835 MB)
-  are archived on Zenodo.
+  are attached (xz-compressed) to the v1.0 release.
 - `logs/` — per-cube output of the cube-and-conquer runs.
 - `data/small_cases.csv` — the small symmetric and asymmetric cases.
 
