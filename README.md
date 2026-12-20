@@ -30,7 +30,7 @@ as a SAT instance.
 | 5 | 3 | 14 | holds | SAT with value-precedence symmetry breaking, checked DRUP certificate |
 | 3 | 5 | 18 | holds | cube-and-conquer, 122 cubes all unsatisfiable (`logs/`) |
 | 4 | 4 | 17 | holds | cube-and-conquer, 187 cubes all unsatisfiable (`logs/`), 685 min on 8 cores |
-| 6 | 3 | 16 | in progress | cube-and-conquer, 203 cubes |
+| 6 | 3 | 16 | holds | cube-and-conquer, 203 cubes all unsatisfiable; cubes 20 and 76 rerun as 154 sub-cubes after a reboot (`logs/`) |
 
 The bound m cannot be lowered: the Cockayne–Lorimer colourings on m−1 vertices have
 no monochromatic n-matching at all. `data/small_cases.csv` also lists an asymmetric
